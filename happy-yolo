@@ -1,0 +1,16 @@
+#!/bin/bash
+# Happy YOLO Wrapper for Bash (Git Bash / Linux / macOS)
+# Auto-patches Happy CLI before running
+#
+# Usage: happy-yolo [any happy arguments]
+# Example: happy-yolo --yolo
+#
+# Repository: https://github.com/Yehonatan-Bar/happy-patch
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+# Check and patch if needed (silent)
+node "$SCRIPT_DIR/check-and-patch-happy.js" 2>/dev/null
+
+# Run happy with all arguments
+happy "$@"
