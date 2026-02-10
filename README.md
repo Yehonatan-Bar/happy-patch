@@ -70,6 +70,9 @@ node patch-happy-yolo.js --restore
 
 # Use wrapper (auto-patches before running)
 happy-yolo --yolo
+
+# Full permissions mode (recommended)
+happy --yolo --permission-mode bypassPermissions
 ```
 
 ## How It Works
